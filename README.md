@@ -25,10 +25,14 @@ There's now the option of clicking to add to a study list and the number of clic
 
 28 Sept: Managed to include an API that gives pronunciation! TTS!!!
 
-Possibilities of next steps:
-1. comparative & superlative irregulars
-2. making sure the tool recognises command forms
-3. all the bod forms - incl. the formal forms
-4. adding Uwch vocab
-5. adding which chapter the word first appeared: in progress
+*End of November update*
+Added/Updated:
+1. Comparative & superlative irregulars
+2. Command forms and concise future endings
+3. Uwch vocab
+4. Changed the export file from XML to CSV with timestamp
+
+   In progress/Next plans:
+1. Adding which chapter the word first appeared. (In progress)
+2. Links/Scaffolding to help learners decide what to do next with CSV files: Memrise? Quizlet? Ask AI to generate a text based on the lexis?
 
